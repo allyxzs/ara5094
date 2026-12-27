@@ -1,0 +1,33 @@
+{
+ "n": 5094,
+ "name": "Animated Pixel Art Curator",
+ "function": "animated pixel art curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffd6a5",
+ "layout": "atelier",
+ "port": 50940,
+ "defaults": [
+  46.0,
+  11.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  34.5,
+  3.83,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (pixel animations)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 30 h20 v20 H30 Z M50 50 h20 v20 H50 Z M70 30 h20 v20 H70 Z M30 70 h20 v20 H30 Z M70 70 h20 v20 H70 Z\" fill=\"#ffd6a5\" opacity=\"0.75\"/><path d=\"M50 30 h20 v20 H50 Z M30 50 h20 v20 H30 Z M70 50 h20 v20 H70 Z M50 70 h20 v20 H50 Z\" fill=\"none\" stroke=\"#ffd6a5\" stroke-width=\"4\"/></svg>"
+}
